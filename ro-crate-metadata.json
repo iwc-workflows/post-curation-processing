@@ -21,7 +21,7 @@
         {
             "@id": "./",
             "@type": "Dataset",
-            "datePublished": "2026-10-16T18:11:34.403882",
+            "datePublished": "2026-10-20T18:25:08.459088",
             "hasPart": [
                 {
                     "@id": "Post_Curation.ga"
@@ -75,7 +75,7 @@
                 "@id": "#galaxy"
             },
             "url": "https://github.com/iwc-workflows/post-curation-processing",
-            "version": "0.2"
+            "version": "0.3"
         },
         {
             "@id": "#galaxy",
